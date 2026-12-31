@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         South Plus MD3E — Material Design 3 Expressive
 // @namespace    https://south-plus.net/md3e
-// @version      1.0.0-dev
+// @version      0.0.1
 // @description  将 South Plus 重构为 Google Material Design 3 Expressive (MD3E) 视觉风格与现代交互操作逻辑
-// @updateURL    https://raw.githubusercontent.com/Jenision/south-plus-redesign/dev/dist/south-plus-md3e.user.js
-// @downloadURL  https://raw.githubusercontent.com/Jenision/south-plus-redesign/dev/dist/south-plus-md3e.user.js
+// @updateURL    https://raw.githubusercontent.com/nichbar/violentscript/main/dist/south-plus-md3e.user.js
+// @downloadURL  https://raw.githubusercontent.com/nichbar/violentscript/main/dist/south-plus-md3e.user.js
 // @match        *://south-plus.net/*
 // @match        *://*.south-plus.net/*
 // @match        *://south-plus.org/*
